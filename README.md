@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:ffd400&height=230&section=header&text=chuzin29&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Designer%20%E2%80%A2%20Gamer&descSize=20&descAlignY=60" alt="header" width="100%"/>
 
 <a href="https://github.com/chuzin29">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FFD400&center=true&vCenter=true&width=600&lines=I'll+meet+you+halfway+%F0%9F%8E%AE;Full+Stack+Developer+%F0%9F%92%BB;Dise%C3%B1o+UI%2FUX+%26+Motion+%F0%9F%8E%A8;Siempre+aprendiendo+algo+nuevo+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FFD400&center=true&vCenter=true&width=600&lines=I'll+meet+you+halfway;Full+Stack+Developer;Dise%C3%B1o+UI%2FUX+%26+Motion;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -16,16 +16,16 @@
 
 ---
 
-## 👾 Sobre mí
+## Sobre mí
 
-- 💻 Desarrollador con gusto por el **backend, frontend y el diseño**.
-- 🎨 Me muevo entre el código y las herramientas creativas (Figma, After Effects, Premiere...).
-- 🎮 Fan de los videojuegos y de crear cosas con **Unity**.
-- 🌱 Ahora mismo aprendiendo: _escribe aquí lo que estás aprendiendo_
-- 🔭 Trabajando en: _escribe aquí tu proyecto actual_
-- 📫 Escríbeme por mis redes 👇
+- Desarrollador con gusto por el **backend, frontend y el diseño**.
+- Me muevo entre el código y las herramientas creativas (Figma, After Effects, Premiere...).
+- Fan de los videojuegos y de crear cosas con **Unity**.
+- Ahora mismo aprendiendo: _escribe aquí lo que estás aprendiendo_
+- Trabajando en: _escribe aquí tu proyecto actual_
+- Escríbeme por mis redes (abajo).
 
-## 🌐 Redes
+## Redes
 
 <p align="left">
   <a href="https://www.instagram.com/jesus.ezb0k">
@@ -36,7 +36,7 @@
   </a>
 </p>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Lenguajes**
 
@@ -61,7 +61,7 @@
 
 ---
 
-## 🟡 Mi contribution graph
+## Mi contribution graph
 
 <div align="center">
   <picture>
@@ -73,7 +73,7 @@
 
 ---
 
-## 📊 Estadísticas
+## Estadísticas
 
 <div align="center">
 
@@ -88,7 +88,7 @@
 
 </div>
 
-### ✍️ Frase dev aleatoria
+### Frase dev aleatoria
 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="quote"/>
