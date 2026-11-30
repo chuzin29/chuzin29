@@ -1,16 +1,16 @@
 <!-- ============ HEADER ANIMADO ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:ffd400&height=230&section=header&text=chuzin29&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Designer%20%E2%80%A2%20Gamer&descSize=20&descAlignY=60" alt="header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:9b0d1f,100:ff1744&height=230&section=header&text=chuzin29&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Designer%20%E2%80%A2%20Gamer&descSize=20&descAlignY=60" alt="header" width="100%"/>
 
 <a href="https://github.com/chuzin29">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FFD400&center=true&vCenter=true&width=600&lines=I'll+meet+you+halfway;Full+Stack+Developer;Dise%C3%B1o+UI%2FUX+%26+Motion;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FF1744&center=true&vCenter=true&width=600&lines=I'll+meet+you+halfway;Full+Stack+Developer;Dise%C3%B1o+UI%2FUX+%26+Motion;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=chuzin29&label=Visitas&color=1f6feb&style=for-the-badge" alt="visitas"/>
-<img src="https://img.shields.io/github/followers/chuzin29?style=for-the-badge&logo=github&color=ffd400&labelColor=0d1117" alt="followers"/>
+<img src="https://komarev.com/ghpvc/?username=chuzin29&label=Visitas&color=d50000&style=for-the-badge" alt="visitas"/>
+<img src="https://img.shields.io/github/followers/chuzin29?style=for-the-badge&logo=github&color=ff1744&labelColor=0d1117" alt="followers"/>
 
 </div>
 
@@ -77,14 +77,14 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=chuzin29&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chuzin29&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="top langs"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=chuzin29&show_icons=true&bg_color=0d1117&title_color=ff1744&icon_color=ff1744&text_color=ffffff&border_color=ff1744&count_private=true&rank_icon=github" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chuzin29&bg_color=0d1117&title_color=ff1744&icon_color=ff1744&text_color=ffffff&border_color=ff1744&layout=compact&langs_count=8" alt="top langs"/>
 
-<img src="https://streak-stats.demolab.com/?user=chuzin29&theme=tokyonight&hide_border=true" alt="streak"/>
+<img src="https://streak-stats.demolab.com/?user=chuzin29&background=0d1117&ring=ff1744&fire=ff1744&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff1744&sideLabels=ff1744&dates=9e9e9e&stroke=ff1744" alt="streak"/>
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=chuzin29&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=chuzin29&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies"/>
 
 </div>
 
@@ -95,4 +95,4 @@
 </div>
 
 <!-- ============ FOOTER ANIMADO ============ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd400,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1744,50:9b0d1f,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
