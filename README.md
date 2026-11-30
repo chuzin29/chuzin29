@@ -21,8 +21,8 @@
 - Desarrollador con gusto por el **backend, frontend y el diseño**.
 - Me muevo entre el código y las herramientas creativas (Figma, After Effects, Premiere...).
 - Fan de los videojuegos y de crear cosas con **Unity**.
-- Ahora mismo aprendiendo: _escribe aquí lo que estás aprendiendo_
-- Trabajando en: _escribe aquí tu proyecto actual_
+- Ahora mismo aprendiendo: algo nuevo con la IA
+- Trabajo: estudiante, en constante aprendizaje
 - Escríbeme por mis redes (abajo).
 
 ## Redes
