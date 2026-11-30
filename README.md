@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:9b0d1f,100:ff1744&height=230&section=header&text=chuzin29&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Designer%20%E2%80%A2%20Gamer&descSize=20&descAlignY=60" alt="header" width="100%"/>
 
 <a href="https://github.com/chuzin29">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FF1744&center=true&vCenter=true&width=600&lines=I'll+meet+you+halfway;Full+Stack+Developer;Dise%C3%B1o+UI%2FUX+%26+Motion;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FF1744&center=true&vCenter=true&width=600&lines=I'll+meet+you+halfway" alt="Typing SVG" />
 </a>
 
 <br/><br/>
