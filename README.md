@@ -1,5 +1,5 @@
-# 💫 About Me:
-I'll meet you halfway
+
+# I'll meet you halfway
 
 
 ## 🌐 Socials:
